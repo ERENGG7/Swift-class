@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:SwiftProject}",
+            "name": "Debug SwiftProject",
+            "target": "SwiftProject",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug SwiftProject"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:SwiftProject}",
+            "name": "Release SwiftProject",
+            "target": "SwiftProject",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release SwiftProject"
+        }
+    ]
+}
