@@ -27,6 +27,9 @@ class Person{
     func increaseAge(by years: UInt){
         self.age+=years
     }
+    func changeId(to newId: String){
+        self.uniqueId = newId
+    }
 }
 
 extension Person{
